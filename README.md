@@ -1,3 +1,16 @@
+# 💫 Hi 👋, I'm Aditya Kumar
+** BS-MS Student @ IISER Berhampur || Web Developer || Aspiring Cryptographer & ML Specialist
+
+Email Me 👉 ✉️ **adityakumar920439@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+
+## 🛠️ On Campus & Technical Focus
+
+- 🔭 **I’m currently working on:** Developing and scaling the **IISER Berhampur SAC Portal** and the Mathematics Club website (**Project Spiral**).
+- 🚀 **Core Venture:** Founder at **ChaCore** — manufacturing activated carbon from tea waste to solve environmental pollution (Selected for national-level presentation by IISER Tirupati).
+- 🌱 **I’m currently learning:** Data Structures & Algorithms, Advanced Python, Java, C, Number Theory, and Cryptology.
+- 👯 **I’m looking to collaborate on:** Full-stack web development for campus initiatives, IoT frameworks, and Cryptography applications.
+- 💬 **Ask me about:** Minimalist UI/UX redesigns, academic study circles, and competitive cricket 🏏 (Player of the Match with 89 off 59 balls!).
+- 📫 **How to reach me:** (mailto:your.adityakumar920439@gmail.com)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adi_iiser) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/adityakumar2030) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityakumar920439@gmail.com) 
